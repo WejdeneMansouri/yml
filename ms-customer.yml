@@ -1,0 +1,10 @@
+build:
+  version: "4.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers --- dev APIs"
+  contactDetails:
+    name: "wej & arij - Tester Ingineer"
+    mail: "wej.arij@iteam-univ.tn"
+  onCallSupport:
+    - (216) 28 660 398
+    - (216) 22 188 551

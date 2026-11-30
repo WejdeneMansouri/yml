@@ -1,0 +1,14 @@
+build:
+  version: "2.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers --- prod APIs"
+  contactDetails:
+    name: "wej & arij - product Owner"
+    mail: "wej.arij@iteam-univ.tn"
+  onCallSupport:
+    - (216) 28 660 398
+    - (216) 22 188 551
+spring:
+  config:
+    activate:
+      on-profile: "prod"
