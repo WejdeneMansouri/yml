@@ -1,8 +1,7 @@
 build:
   version: "3.0"
 customers:
-  message: "Welcome to iTeam cash bank-customers GIT   QA APIs"
-  contactDetails:
+  message: "TEST GITHUB REMOTE CONFIGURATION 2026"  contactDetails:
     name: "wej & arij - QA Ingineer"
     mail: "wej.arij@iteam-univ.tn"
   onCallSupport:
