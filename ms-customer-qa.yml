@@ -1,9 +1,10 @@
 build:
   version: "3.0"
 customers:
-  message: "TEST GITHUB REMOTE CONFIGURATION 2026"  contactDetails:
+  message: "TEST GITHUB REMOTE CONFIGURATION 2026"
+  contactDetails:
     name: "wej & arij - QA Ingineer"
     mail: "wej.arij@iteam-univ.tn"
   onCallSupport:
-    - (216) 28 660 398
-    - (216) 22 188 551
+    - "(216) 28 660 398"
+    - "(216) 22 188 551"
