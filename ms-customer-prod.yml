@@ -8,7 +8,3 @@ customers:
   onCallSupport:
     - (216) 28 660 398
     - (216) 22 188 551
-spring:
-  config:
-    activate:
-      on-profile: "prod"
